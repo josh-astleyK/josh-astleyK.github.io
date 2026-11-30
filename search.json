@@ -1,0 +1,302 @@
+[
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "joshua.astley@kcl.ac.uk\n\nEmail\nGoogle Scholar\nORCID\nLinkedIn\nGitHub\nKCL profile\n\nSchool of Biomedical Engineering and Imaging SciencesKing's College London",
+    "crumbs": [
+      "Contact"
+    ]
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks & Teaching",
+    "section": "",
+    "text": "I am currently co-supervising a PhD student in lung image synthesis at the University of Sheffield (since October 2024). In addition, I have co-supervised six full-time SSC medical students on 6-week medical imaging placements and three MSc students on 4-month projects. Furthermore, I have delivered lectures on AI in medical imaging at the University of Sheffield and I am currently a tutorial leader on the ‘Introduction to Machine Learning Applications in Healthcare’ course at King’s College London.",
+    "crumbs": [
+      "Talks & Teaching"
+    ]
+  },
+  {
+    "objectID": "talks.html#teaching-and-supervision",
+    "href": "talks.html#teaching-and-supervision",
+    "title": "Talks & Teaching",
+    "section": "",
+    "text": "I am currently co-supervising a PhD student in lung image synthesis at the University of Sheffield (since October 2024). In addition, I have co-supervised six full-time SSC medical students on 6-week medical imaging placements and three MSc students on 4-month projects. Furthermore, I have delivered lectures on AI in medical imaging at the University of Sheffield and I am currently a tutorial leader on the ‘Introduction to Machine Learning Applications in Healthcare’ course at King’s College London.",
+    "crumbs": [
+      "Talks & Teaching"
+    ]
+  },
+  {
+    "objectID": "talks.html#invited-talks-and-presentations",
+    "href": "talks.html#invited-talks-and-presentations",
+    "title": "Talks & Teaching",
+    "section": "Invited talks and presentations",
+    "text": "Invited talks and presentations\n\n2026 MICCAI Machine Learning in Clinical Neuroimaging, Strasbourg (invited, 7 min)\n2025 MIDL Doctoral Symposium, Salt Lake City (invited, 20 min)\n2025 Royal Society Pairing Scheme, House of Lords (3 min)\n2024 Institute of Physics Medical Physics Translation Meeting, London (invited)\n2024 British Thoracic Society Winter Meeting, London (oral)\n2022 AAPM CT Ventilation Working Group (invited)\n2022 MIDL, ETH Zurich (oral)\n2021 AAPM CT Ventilation Working Group (invited); MIDL (oral)\n2020 MICCAI Thoracic Image Analysis workshop (oral)\n\n\n\n\nPresenting my thesis work at the Institute of Physics after winning the Medical Physics Group thesis prize.",
+    "crumbs": [
+      "Talks & Teaching"
+    ]
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research Themes",
+    "section": "",
+    "text": "My research falls into three connected strands, broadly covering my PhD work, Postdoctoral work at the University of Sheffield, and then my Postdoc work at King’s College London.",
+    "crumbs": [
+      "Research Themes"
+    ]
+  },
+  {
+    "objectID": "research.html#lung-imaging-with-ai",
+    "href": "research.html#lung-imaging-with-ai",
+    "title": "Research Themes",
+    "section": "Lung imaging with AI",
+    "text": "Lung imaging with AI\nHow can we see how well someone’s lungs are working?\nA normal chest scan shows what the lungs look like, but not how well air actually flows through them. A specialised type of MRI can show lung function in high detail; the patient breathes in a harmless gas (xenon-129 or helium-3) that is then imaged in the lungs, where areas the gas cannot reach show up as dark “ventilation defects”. It gives a remarkably detailed picture of diseases such as asthma, COPD and cystic fibrosis.\nHowever, these scans need specialist equipment, as well as postprocessing to turn them into useful information a doctor can use; this has traditionally meant hours of manual work outlining the lungs and improving image quality. My PhD, at the POLARIS lung imaging centre funded by Yorkshire Cancer Research, asked whether AI could both aid in these burdensome analysis tasks and reduce the requirement for expensive, specialised equipment.\nI developed deep learning solutions to delineate the lungs automatically on functional hyperpolarised gas MRI and on standard structural MRI, including across different hospitals, scanners and diseases. One of these tools, which estimates the outline of the whole lung cavity, is now used in lung imaging centres around the world. I have also built models that synthesise hyperpolarised gas MRI ventilation images from standard MRI or CT scans that hospitals routinely acquire. Furthermore, I have developed a system to predict key functional biomarkers directly from lung images with associated confidence in the prediction, improving clinical translation.\nFind out more in our papers on lung outlining, image synthesis and uncertainty-aware quantification, or see all publications.\n\n\n\nOrdinary lung MRI (left) turned into a ventilation image by our AI (fourth column), alongside the real gas MRI scan (third column). Figure 3, Astley et al., Scientific Reports (CC BY).",
+    "crumbs": [
+      "Research Themes"
+    ]
+  },
+  {
+    "objectID": "research.html#asthma-copd-and-lung-cancer",
+    "href": "research.html#asthma-copd-and-lung-cancer",
+    "title": "Research Themes",
+    "section": "Asthma, COPD and lung cancer prediction",
+    "text": "Asthma, COPD and lung cancer prediction\nCan AI help us diagnose lung disease and predict what will happen next?\nAsthma and COPD can look very similar in medical images, but they are treated differently by clinicians; therefore, it is important for us to be able to identify the disease group as early in the clinical pathway as possible. Working with clinicians in Sheffield, I used AI techniques to classify disease groups from xenon MRI alone. Importantly, the AI also shows which parts of the lung it used to decide, revealing interesting novel patterns. Asthma tends to appear as spread-out, elongated areas, whereas COPD appears as more compact, rounder patches.\nI have also investigated how asthma and COPD change over time and who is most at risk of getting worse. Using a range of lung imaging biomarkers and clinical metrics I predicted decline in ventilation and used explainable AI techniques to determine which biomarkers were most important in the prediction; this work was funded by AstraZeneca whom I worked closely with including collaborations with their internal researchers and clinicians.\nI expanded my experience through a collaboration with Prof Matthew Hatton and used deep learning to predict overall survival in people with lung cancer being treated with radiotherapy. We used explainable AI techniques to assess how incidental radiation dose to different organs during radiotherapy affected survival.\nIn 2025 I was part of a team funded by the South Yorkshire Digital Health Hub to combine CT scans, whole-slide pathology images and patient information to predict how lung cancer patients respond to treatment.\nThe aim throughout all these projects was to make predictions that doctors can scrutinise and evaluate, not just a black box recommendation which would be unlikely to be used in clinical care.\nFind out more in our papers on asthma and COPD classification and lung cancer survival prediction.\n\n\n\nPatients with both asthma and COPD, sorted by whether the AI saw more features of COPD (left) or asthma (right). In each map, blue marks the regions that mattered most to the prediction and red those that mattered less. Adapted (cropped) from Figure 5, Astley et al., ERJ Open Research (CC BY).",
+    "crumbs": [
+      "Research Themes"
+    ]
+  },
+  {
+    "objectID": "research.html#brain-mapping-for-epilepsy-surgery",
+    "href": "research.html#brain-mapping-for-epilepsy-surgery",
+    "title": "Research Themes",
+    "section": "Brain mapping for epilepsy surgery",
+    "text": "Brain mapping for epilepsy surgery\nCan we draw around 134 regions of the brain on a standard computer, quickly enough to be used in the clinic?\nFor several neurosurgeries a brain parcellation, which defines labels of every part of the brain on a patient’s MRI, is required. Surgeons need to know exactly which structure is which in order to plan where to place depth electrodes and find where seizures start (SEEG); surgeons need to avoid important regions and structures for them to be successful.\nAt King’s College London I am the lead AI developer on the EpiNav™ software team. EpiNav™ provides automated risk scoring and image-guided information to help surgeons plan operations effectively and safely. The challenge is that the most detailed brain parcellation methods can take many hours per scan, while faster AI tools often need a powerful graphics card and give coarser maps; many hospitals do not have that kind of computing.\nMy recent work has focused on reducing the computational requirements and improving the accuracy of brain parcellation using novel AI techniques, so they can be run in under 5 minutes on standard NHS workstations. Additionally, my current research integrates some of the techniques I have used previously for explainability and uncertainty quantification to allow brain parcellation algorithms to work in patients with distorted anatomies, widening the clinical scenarios in which they can be used.\nI am also interested in what it takes to get tools like these into hospitals safely. EpiNav™ is currently undergoing a quality management system (QMS) process with the aim of achieving EU and UK regulation as a medical device by 2028.\nFind out more in the paper “Rapid Whole-Brain Parcellation” (MICCAI MLCN 2026), listed on the publications page.\n\n\n\nBrain parcellation in three patients. From left to right: the MRI scan, the reference labels from an established but slower method (GIF), a standard AI model (UNet), our full-size model (UMamba) and our compressed model (UMamba-lite). Each colour is a different brain region. DSC measures overlap with the reference, where 1 is a perfect match. From Astley et al., Rapid Whole-Brain Parcellation, MICCAI MLCN 2026.",
+    "crumbs": [
+      "Research Themes"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Joshua Astley",
+    "section": "",
+    "text": "Dr Joshua R. Astley\n\n\nAI for Medical Imaging | Neuroimaging | Lung Imaging",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#research-themes",
+    "href": "index.html#research-themes",
+    "title": "Joshua Astley",
+    "section": "Research Themes",
+    "text": "Research Themes\n\n\nLung imaging with AI\nFrom structure to function: turning routine scans into hyperpolarised gas MRI. More\n\n\nAsthma, COPD and lung cancer prediction\nExplainable AI to classify disease and predict disease progression. More\n\n\nBrain mapping for epilepsy surgery\nFast, efficient and reliable brain parcellation to support surgical planning. More",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#in-the-press",
+    "href": "index.html#in-the-press",
+    "title": "Joshua Astley",
+    "section": "In the press",
+    "text": "In the press\n\nEngaging Parliament, University of Sheffield INSIGNEO\nThe heart of the matter: how advances in medical physics impact cardiology, Physics World\nDrawing lung scans on the sofa, University of Sheffield",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#moments",
+    "href": "index.html#moments",
+    "title": "Joshua Astley",
+    "section": "Moments",
+    "text": "Moments\n\n\n\n\nMIDL Doctoral Symposium hike in Zurich 2022 with the Young Researcher Board.\n\n\n\n\n\nPeter Mansfield Innovation Award in MRI, presented by Siemens Healthineers and the British and Irish chapter of ISMRM.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m Josh, a postdoctoral research associate in AI and neuroimaging at King’s College London. I build AI tools for various medical imaging applications. I care about clinical translation and enjoy both the technical element of my job as well as the interactions I am lucky enough to have with clinicians and patients.\nMost of my research so far has been in respiratory applications, and I am now applying the same ideas to neurosurgical planning. Alongside research, I enjoy teaching, supervising students and talking to people outside science, from clinicians to policymakers.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#hello-world",
+    "href": "about.html#hello-world",
+    "title": "About",
+    "section": "",
+    "text": "I’m Josh, a postdoctoral research associate in AI and neuroimaging at King’s College London. I build AI tools for various medical imaging applications. I care about clinical translation and enjoy both the technical element of my job as well as the interactions I am lucky enough to have with clinicians and patients.\nMost of my research so far has been in respiratory applications, and I am now applying the same ideas to neurosurgical planning. Alongside research, I enjoy teaching, supervising students and talking to people outside science, from clinicians to policymakers.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#how-i-got-here",
+    "href": "about.html#how-i-got-here",
+    "title": "About",
+    "section": "How I got here",
+    "text": "How I got here\nUniversity was not part of my original plan. I worked in retail from the age of 16 and I chose engineering at University on a whim. I ended up studying Mechanical Engineering at the University of Sheffield, and my final-year project was a companion robot to support people with Multiple Sclerosis, which won the department’s Baker Prize for the best dissertation. I also wrote for the Multiple Sclerosis Trust magazine, which taught me how to explain technical ideas to a general audience.\n\n\n\nReceiving the Baker Prize for the best dissertation in Mechanical Engineering, 2019.\n\n\nAn engineering placement at a defence company convinced me I wanted to do something more meaningful, and lung disease is close to home for me: my father had COPD and lung cancer. I contacted lung MRI experts Professor Jim Wild and Dr Bilal Tahir and offered to help in my spare time. I had been outlining the lungs on MRI scans by hand, which was slow, so I started building a CNN-based solution to speed things up.\nThat turned into a summer research placement at the INSIGNEO Institute for in silico Medicine in 2019, then a PhD at the POLARIS lung imaging centre. My thesis was about using AI to analyse structural and functional lung scans, and it won the Institute of Physics Medical Physics Group prize for the Best PhD thesis. I went on to work as a postdoctoral researcher in Sheffield, where my work expanded to lung disease prediction, integrating explainable AI and uncertainty quantification principles. During my postdoctoral work I was successful in receiving a grant (£64,500) from the South Yorkshire Digital Health Hub to continue the development of my research; for this I was named as co-investigator and lead AI developer on the Explainable AI-based Multi-modal Prediction in Lung cancer treatment (Ex.A.M.P.L.e) project.\n\n\n\nGraduating from the University of Sheffield.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#what-im-working-on-now",
+    "href": "about.html#what-im-working-on-now",
+    "title": "About",
+    "section": "What I’m working on now",
+    "text": "What I’m working on now\nMy current work at King’s focuses on developing AI methods for neurosurgical applications such as SEEG trajectory planning, image-guided tumour biopsies and deep brain stimulation. I work on a project called EpiNav™ which provides automated risk scoring and image-guided information for surgeons to plan surgeries effectively and safely. The challenge is not just accuracy and reliability but building something light enough to run in a normal hospital as part of the surgical workflow. EpiNav™ is currently undergoing a QMS procedure with the aim of achieving EU and UK regulation as a medical device by 2028; this has meant learning a great deal about medical device regulation and quality management, which is a part of getting research into the clinic that I find rewarding.\nI also hold honorary contracts at University College London and UCL Hospitals NHS Trust.\nYou can read more on the Research page.\n\n\n\nEpiNav™ logo.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#beyond-the-lab",
+    "href": "about.html#beyond-the-lab",
+    "title": "About",
+    "section": "Beyond the lab",
+    "text": "Beyond the lab\nI enjoy taking science out of the lab. I was selected for the Royal Society Parliamentary Pairing Scheme, which paired me with a member of the House of Lords to promote the need for regulation in industries where silicosis is a real risk. I now contribute to the All-Party Parliamentary Group on respiratory health and maintain a relationship and interest with many of the people I met. I was previously a member of the Young Researcher Board of the Medical Imaging and Deep Learning (MIDL) Foundation, and I sit on a research staff network committee at King’s. You can read more on the Policy & Engagement page.\nI co-supervise medical and postgraduate students, give occasional lectures on AI in medical imaging, run PPIE workshops on AI in healthcare and have delivered training for radiographers on using AI in their work. I also review papers for several journals and conferences. You can find out more on the Talks & Teaching page.\nAway from work I play five-a-side football and teach judo at a local club. I enjoy photography, film, David Lynch and damn fine coffee!",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About",
+    "section": "Skills",
+    "text": "Skills\nPython, Bash, MATLAB, SQL, R. PyTorch, TensorFlow, MONAI, scikit-learn. Linux, macOS, Windows. HPC and Azure.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#awards",
+    "href": "about.html#awards",
+    "title": "About",
+    "section": "Awards",
+    "text": "Awards\n\n\n\n\n\n\n\nYear\nAward\n\n\n\n\n2025\nMagna Cum Laude Merit Award, ISMRM\n\n\n2025\nTop Viewed Article 2023, Journal of Magnetic Resonance Imaging\n\n\n2025\nPeter Mansfield Innovation Award in MRI, Siemens Healthineers\n\n\n2023\nBest PhD Thesis in Medical Physics, Institute of Physics\n\n\n2023\nTop Downloaded Article 2022, Journal of Magnetic Resonance Imaging\n\n\n2023\nTop Cited Article 2021, British Journal of Radiology\n\n\n2019\nBaker Prize for best dissertation in Mechanical Engineering, University of Sheffield",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Full list on Google Scholar. Open each entry for a summary.",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\n\n\nRapid Whole-Brain Parcellation\n\n\nAstley JR, et al. MICCAI Machine Learning in Clinical Neuroimaging (MLCN) 2026. Publication details to be confirmed\n\n\n\n\nSummary\n\n\nFine-grained brain parcellation is valuable for neurosurgical planning. Conventionally, atlas-based tools are used; however, they are often slow and computationally expensive; deep learning alternatives typically need a GPU and produce coarser label sets. We developed a 134-class UMamba-based 3D parcellation network, then subsequently compared three model compression strategies, including depthwise-separable convolutions, knowledge distillation and filter-width reduction. Filter-width reduction preserved accuracy while shrinking the model four-fold and reducing CPU inference time from 3.21 to 1.54 minutes. Adding channel attention, 8-bit quantisation and memory mapping further reduced memory and storage demands. On ten shared subcortical structures, our lightweight model was more accurate and faster than FastSurfer and SynthSeg.\n\n\n\n\nFrom Astley et al., Rapid Whole-Brain Parcellation, MICCAI MLCN 2026.\n\n\n\n Code and model\n\n\n\n\nExplainable AI-based classification of asthma and COPD from 129Xe ventilation MRI\n\n\nAstley JR, et al. ERJ Open Research. doi:10.1183/23120541.00234-2026\n\n\n\n\nSummary\n\n\nAsthma and COPD can look very similar in the clinic, but they are treated differently, so getting the diagnosis right matters. We trained AI models to tell the two conditions apart directly from a hyperpolarised gas MRI scan, where the patient breathes in xenon gas that reveals how air is distributed across the lungs. The correct disease was identified in 83% of test patients. We also used a technique called occlusion sensitivity to understand which parts of the image were most important for the classification. We found that asthma tended to produce spread-out, elongated patterns, while COPD produced tighter, rounder patches; from this we proposed a sphericity-based metric which can identify the asthma- or COPD-ness of scans. The approach could help clinicians diagnose patients who have features of both conditions.\n\n\n\n\nFigure 2, Astley et al., ERJ Open Research (CC BY).\n\n\n\n Code and model\n\n\n\n\nUncertainty-Aware, End-to-End Deep Learning for Functional Lung MRI Quantification Using 129Xe and 1H MRI\n\n\nAstley JR, et al. Radiology: Cardiothoracic Imaging. doi:10.1148/ryct.250371\n\n\n\n\nSummary\n\n\nXenon MRI shows which parts of the lungs are ventilated; from this, doctors construct a biomarker called the ventilation defect percentage. Producing that number normally needs several manual segmentation steps from an expert. We built a multi-channel CNN-based network which directly predicts the VDP from 129Xe-MRI scans without intermediary steps. In addition, the network also indicates how confident it is in each answer. It predicts VDP within about 1 percentage point of the expert-corrected value, and it correctly classified clinically low ventilation patients in 32 of 35 test cases. The confidence estimate matters because it lets a clinician see when manual intervention may be required.\n\n\n\n\nFigure 2, Astley et al., Radiology: Cardiothoracic Imaging (CC BY).\n\n\n\n Code and model",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#section-1",
+    "href": "publications.html#section-1",
+    "title": "Publications",
+    "section": "2025",
+    "text": "2025\n\n\nPhenotyping asthma and/or chronic obstructive pulmonary disease using 129Xe MRI and comprehensive physiologic testing\n\n\nMarshall H, Smith LJ, Biancardi AM, Collier GJ, Chan HF, Hughes PJC, Brook ML, Astley JR, et al. American Journal of Respiratory and Critical Care Medicine. doi:10.1164/rccm.202501-0288OC\n\n\n\n\nSummary\n\n\nAsthma and COPD overlap considerably under conventional diagnostic criteria, yet they require different treatment. This study assessed 165 patients with asthma and/or COPD recruited from primary care, combining hyperpolarised xenon-129 MRI and proton MRI with comprehensive pulmonary function testing. Compared with asthma, COPD showed reduced and more heterogeneous ventilation, larger acinar dimensions and lower gas transfer. MRI differences persisted among patients with normal FEV1 or gas transfer on lung function tests. Together, xenon MRI and lung function testing provide distinct airway disease signatures that may aid diagnosis and help guide treatment.\n\n\n\n\nFigure 2, Marshall et al., American Journal of Respiratory and Critical Care Medicine (CC BY 4.0).\n\n\n\n\n\n\n\n129Xe-MRI ventilation and acinar abnormalities highlight the significance of spirometric dysanapsis: findings from the NOVELTY ADPro UK substudy\n\n\nSmith LJ, Marshall H, Jakymelen D, Biancardi A, Collier G, Chan HF, Hughes PJC, Brook ML, Astley JR, et al. Thorax. doi:10.1136/thorax-2024-222347\n\n\n\n\nSummary\n\n\nAirway dysanapsis, a mismatch between airway size and lung volume, is associated with an increased risk of developing COPD. This study used hyperpolarised xenon-129 MRI to compare 43 patients with asthma and/or COPD who had dysanapsis on spirometry with 43 age-matched patients with normal spirometry. Those with dysanapsis had significantly more ventilation defects and larger acinar (air sac) dimensions; only this group showed a significant increase in ventilation defects at one-year follow-up. Within the group, a lower FEV1/FVC ratio was associated with more extensive defects. These findings show that spirometric dysanapsis in asthma and COPD reflects significant underlying lung disease.\n\n\n\n\nFigure 3, Smith et al., Thorax (CC BY 4.0).",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#section-2",
+    "href": "publications.html#section-2",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\n\n\nExplainable deep learning-based survival prediction for non-small cell lung cancer patients undergoing radical radiotherapy\n\n\nAstley JR, et al. Radiotherapy and Oncology. doi:10.1016/j.radonc.2024.110084\n\n\n\n\nSummary\n\n\nSurvival in non-small cell lung cancer is conventionally modelled with Cox proportional hazards regression, which assumes a simple linear relationship between patient factors and risk. We compared this with random survival forests and a deep learning network for predicting overall survival in 471 patients treated with radiotherapy, using only pre-treatment variables. Deep learning performed best, with a concordance index of 0.670 and a significantly improved Brier score. To interpret the predictions, we adapted an explainable AI technique (LIME) to survival analysis, which identified cancer stage, chemotherapy and mean radiation dose to the oesophagus as the most influential factors in the deep learning model. This transparency is important if such models are to inform treatment decisions.\n\n\n\n\nFigure 4, Astley et al., Radiotherapy and Oncology (CC BY 4.0).\n\n\n\n Code and model",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#section-3",
+    "href": "publications.html#section-3",
+    "title": "Publications",
+    "section": "2023",
+    "text": "2023\n\n\nPhysVENeT: a physiologically-informed deep learning-based framework for the synthesis of 3D hyperpolarized gas MRI ventilation\n\n\nAstley JR, et al. Scientific Reports. doi:10.1038/s41598-023-38105-w\n\n\n\n\nSummary\n\n\nHyperpolarised gas MRI provides detailed maps of lung ventilation, but requires specialist equipment and inhaled contrast agents. We developed PhysVENeT, a multi-channel 3D convolutional neural network that synthesises ventilation images from inspiratory and expiratory proton MRI. Using data from 170 participants, including external validation in a previously unseen disease (post-COVID-19), PhysVENeT significantly outperformed conventional proton MRI ventilation mapping and deep learning approaches without these physiological inputs. It reproduced ventilation defects and showed minimal overfitting, a step towards functional lung imaging without specialist gases or ionising radiation.\n\n\n\n\nFigure 3, Astley et al., Scientific Reports (CC BY)\n\n\n\n\n\n\n\nA hybrid model- and deep learning-based framework for functional lung image synthesis from multi-inflation CT and hyperpolarized gas MRI\n\n\nAstley JR, et al. Medical Physics. doi:10.1002/mp.16369\n\n\n\n\nSummary\n\n\nCT is routinely acquired in lung disease, whereas hyperpolarised gas MRI of ventilation is available in few centres. We developed a hybrid framework that combines physiological modelling of CT ventilation with a multi-channel deep learning network to synthesise gas MRI ventilation images from non-contrast inspiratory and expiratory CT. In six-fold cross-validation on 47 participants, the hybrid approach correlated significantly better with real helium-3 MRI than CT ventilation modelling alone or other deep learning configurations, and gave more accurate estimates of the ventilated lung percentage. Potential applications include functional lung avoidance radiotherapy and monitoring treatment response.\n\n\n\n\nFigure 3, Astley et al., Medical Physics (CC BY)\n\n\n\n\n\n\n\nImplementable Deep Learning for Multi-sequence Proton MRI Lung Segmentation: A Multi-center, Multi-vendor, and Multi-disease Study\n\n\nAstley JR, et al. Journal of Magnetic Resonance Imaging. doi:10.1002/jmri.28643\n\n\nAccompanied by an editorial in the Journal of Magnetic Resonance Imaging by Hadj Bouzid and Dournes.\n\n\n\n\nSummary\n\n\nLung segmentation on proton MRI is a prerequisite for many quantitative measurements, but most deep learning methods had been developed using data from a single centre and a narrow range of acquisitions. We trained convolutional neural networks on a deliberately heterogeneous dataset and evaluated them on 809 scans spanning multiple diseases, sequences, field strengths, vendors and centres. A 3D network significantly outperformed both its 2D equivalent and a conventional clustering method, achieving a median Dice score of 0.961 on internal testing and 0.973 on external validation data. This robustness makes the approach suitable for practical use beyond the centre where it was developed and provides a platform for the expanded use of non-ionising imaging in respiratory care.\n\n\n\n\nFigure 1, Astley et al., J Magn Reson Imaging (CC BY)\n\n\n\n Code and model",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#section-4",
+    "href": "publications.html#section-4",
+    "title": "Publications",
+    "section": "2022",
+    "text": "2022\n\n\nA dual-channel deep learning approach for lung cavity estimation from hyperpolarized gas and proton MRI\n\n\nAstley JR, et al. Journal of Magnetic Resonance Imaging. doi:10.1002/jmri.28519\n\n\nAccompanied by an editorial in the Journal of Magnetic Resonance Imaging by Munidasa and Santyr.\n\n\n\n\nSummary\n\n\nCalculating the ventilation defect percentage requires an estimate of the whole lung cavity from proton MRI, which is often misaligned with the corresponding hyperpolarised gas MRI and, therefore, corrected by hand. We developed a dual-channel convolutional neural network that takes both xenon-129 and proton MRI as inputs, and compared it with single-input alternatives using 480 paired scans. The dual-channel network was significantly more accurate, with a median Dice score of 0.967. Ventilation defect percentages derived automatically were statistically indistinguishable from manual values. This tool is now used in lung imaging centres around the world.\n\n\n\n\nFigure 3, Astley et al., J Magn Reson Imaging (CC BY)\n\n\n\n Code and model\n\n\n\n\nLarge-scale investigation of deep learning approaches for ventilated lung segmentation using multi-nuclear hyperpolarized gas MRI\n\n\nAstley JR, et al. Scientific Reports. doi:10.1038/s41598-022-14672-2\n\n\n\n\nSummary\n\n\nQuantifying lung ventilation from hyperpolarised gas MRI requires segmentation of the ventilated lung, which is time-consuming to correct manually. We evaluated several 3D convolutional neural networks and training strategies on 759 helium-3 and xenon-129 scans from 341 healthy participants and patients with a wide range of diseases. A 3D nn-UNet trained on both gases performed best, with a mean Dice score of 0.963, significantly outperforming conventional clustering methods and agreeing very closely with expert lung volumes. The network correctly excluded airways and artefacts, which should remove or greatly reduce the need for manual editing, leading to improved clinical translation of hyperpolarised gas MRI.\n\n\n\n\nFigure 2, Astley et al., Scientific Reports (CC BY)\n\n\n\n Code and model",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#section-5",
+    "href": "publications.html#section-5",
+    "title": "Publications",
+    "section": "2021",
+    "text": "2021\n\n\nDeep learning in structural and functional lung image analysis\n\n\nAstley JR, et al. The British Journal of Radiology. doi:10.1259/bjr.20201107\n\n\n\n\nSummary\n\n\nThis invited review introduces the principles of deep learning for lung image analysis and systematically reviews its application to segmentation, registration, reconstruction and synthesis, following PRISMA guidelines. Of 479 studies identified, 82 met the eligibility criteria. Segmentation was the most common application (65.9%), while only 12.9% of studies used functional imaging, highlighting a clear opportunity for research. We also identified barriers to clinical adoption: inconsistent validation and evaluation strategies, limited generalisability between sites, incomplete methodological reporting and a lack of interpretability.",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#section-6",
+    "href": "publications.html#section-6",
+    "title": "Publications",
+    "section": "2020",
+    "text": "2020\n\n\n3D Deep Convolutional Neural Network-Based Ventilated Lung Segmentation Using Multi-nuclear Hyperpolarized Gas MRI\n\n\nAstley JR, et al. MICCAI Thoracic Image Analysis (TIA 2020), LNCS 12502. doi:10.1007/978-3-030-62469-9_3\n\n\n\n\nSummary\n\n\nSegmenting the ventilated lung on hyperpolarised gas MRI is necessary to calculate clinical biomarkers, but conventional methods need manual correction. In an early version of our larger 2022 study, we trained a 3D V-Net convolutional neural network on 743 helium-3 and xenon-129 scans from 326 healthy participants and patients with a range of lung diseases. Training on both gases together gave the best performance, with a mean Dice score of 0.958, significantly outperforming conventional clustering methods while correctly excluding airways and noise artefacts.\n\n\n\n\nFigure 3, Astley et al., Thoracic Image Analysis, MICCAI 2020 (Springer).\n\n\n\n Code and model",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "engagement.html",
+    "href": "engagement.html",
+    "title": "Policy & Engagement",
+    "section": "",
+    "text": "I was selected for the highly competitive Royal Society Parliamentary Pairing Scheme in 2025. The Pairing Scheme matched me with Baroness Natalie Bennett. She visited the POLARIS lung imaging group in Sheffield to see our work on xenon MRI, and I later spent time in Parliament for talks, tours and shadowing her. We discussed how lung MRI could help with earlier diagnosis and monitoring of respiratory disease in the community. It was inspiring to see how willing policymakers are to bring scientific evidence into decisions. I have continued to be involved in policymaking as a contributor to the All-Party Parliamentary Group on respiratory health (silicosis and asthma).\n\n\n\n\n\nWith Baroness Natalie Bennett during her visit to POLARIS at the University of Sheffield.\n\n\n\n\n\nAt the Houses of Parliament during the Royal Society Pairing Scheme.\n\n\n\n\n\n\n\nWith Baroness Natalie Bennett at the Palace of Westminster, as part of the Royal Society Pairing Scheme.",
+    "crumbs": [
+      "Policy & Engagement"
+    ]
+  },
+  {
+    "objectID": "engagement.html#science-policy",
+    "href": "engagement.html#science-policy",
+    "title": "Policy & Engagement",
+    "section": "",
+    "text": "I was selected for the highly competitive Royal Society Parliamentary Pairing Scheme in 2025. The Pairing Scheme matched me with Baroness Natalie Bennett. She visited the POLARIS lung imaging group in Sheffield to see our work on xenon MRI, and I later spent time in Parliament for talks, tours and shadowing her. We discussed how lung MRI could help with earlier diagnosis and monitoring of respiratory disease in the community. It was inspiring to see how willing policymakers are to bring scientific evidence into decisions. I have continued to be involved in policymaking as a contributor to the All-Party Parliamentary Group on respiratory health (silicosis and asthma).\n\n\n\n\n\nWith Baroness Natalie Bennett during her visit to POLARIS at the University of Sheffield.\n\n\n\n\n\nAt the Houses of Parliament during the Royal Society Pairing Scheme.\n\n\n\n\n\n\n\nWith Baroness Natalie Bennett at the Palace of Westminster, as part of the Royal Society Pairing Scheme.",
+    "crumbs": [
+      "Policy & Engagement"
+    ]
+  },
+  {
+    "objectID": "engagement.html#community-and-leadership",
+    "href": "engagement.html#community-and-leadership",
+    "title": "Policy & Engagement",
+    "section": "Community and leadership",
+    "text": "Community and leadership\n\nYoung Researcher Board member, Medical Imaging and Deep Learning (MIDL) Foundation (2024–25)\nCommittee member, KCL BMEIS Research Staff Network\nCo-ran the Early Career Researchers in MR Science group, University of Sheffield\nFrom Bench to Bedside: volunteer at New Scientist Live 2026\nImproving Research Community Builder Award (Orben Group): organised a screening of ‘Picture a Scientist’ with accompanying panel session for Women in STEM month.\nNIHR Introduction to Good Clinical Practice (GCP) – CPD Certification Service\nKCL BMEIS QMS training and certification - London Institute of Healthcare Engineering.\nResearch Retold: Designing a Research Communication Plan – Interactive Workshop\n\n\n\n\n\nWith fellow members of the MIDL Young Researcher Board at MIDL 2025, Salt Lake City, Utah.\n\n\n\n\n\nWith colleagues from King’s School of Biomedical Engineering and Imaging Sciences at New Scientist Live, on our stand about the regulation of medical devices.",
+    "crumbs": [
+      "Policy & Engagement"
+    ]
+  }
+]
